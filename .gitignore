@@ -1,0 +1,8 @@
+.env
+.env.*
+.harness/
+internal/
+proprietary/
+*.pem
+*.key
+target/
