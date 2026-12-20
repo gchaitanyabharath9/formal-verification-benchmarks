@@ -6,3 +6,4 @@ proprietary/
 *.pem
 *.key
 target/
+.wrangler/
