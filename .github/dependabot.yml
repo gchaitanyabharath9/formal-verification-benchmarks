@@ -1,0 +1,6 @@
+version: 2
+updates:
+  - package-ecosystem: cargo
+    directory: /benchmarks/rust-kani-policies
+    schedule:
+      interval: weekly
