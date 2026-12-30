@@ -14,6 +14,10 @@ flowchart LR
 - `benchmarks/rust-kani-policies/`: Zero-panic integer-cap policy proofs.
 - `benchmarks/rattle-research/`: Isolated x86-64 Linux research comparison.
 
+## Security
+
+Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md), which also records the latest security scan and its known open items.
+
 ## Running Locally
 ```bash
 ./scripts/ci/guard.sh
